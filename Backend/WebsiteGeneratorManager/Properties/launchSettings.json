@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "WebsiteGeneratorManager": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
